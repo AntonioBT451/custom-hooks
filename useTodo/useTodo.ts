@@ -1,6 +1,6 @@
 import { useEffect, useReducer } from 'react'
-import type { stateType } from '../08-useReducer/todoReducer';
-import { todoReducer } from '../08-useReducer/todoReducer';
+import type { stateType } from './todoReducer';
+import { todoReducer } from './todoReducer';
 
 const initialState: stateType[] = [
     // {
